@@ -1,0 +1,59 @@
+.card {
+    border-radius: 12px;
+    border: solid 1px #adadff;
+    background: #adadff40;
+    padding: 12px;
+}
+
+.card .card-heading {
+    color: #fff;
+    text-align: center;
+    margin: 6px 0;
+}
+
+table {
+    border: solid 1px #8080ff;
+    border-collapse: collapse;
+    background: none;
+    width: 100%;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+table th, table td {
+    border-bottom: solid 1px #8080ff;
+    padding: 6px;
+    background: #adadff80;
+}
+
+table th {
+    background: #dadaffa0;
+}
+
+table input, table select {
+    background: none;
+    width: 100%;
+    padding: 6px;
+    outline: none;
+    border: none;
+    color: #fff;
+}
+
+table input::placeholder {
+    color: #adadad;
+}
+
+table button {
+    background: #252585;
+    color: #fff;
+    width: 100%;
+    padding: 7px;
+    border: solid 1px #adadff;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+table button:hover {
+    filter: brightness(1.5);
+}

@@ -1,0 +1,97 @@
+.export-form {
+    position: absolute;
+    top: 25px;
+    left: 25px;
+    right: 25px;
+    bottom: 25px;
+    z-index: 999;
+    background: #05054580;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+    gap: 25px;
+}
+
+.export-form.hide {
+    transform: scale(0);
+}
+
+.export-form input {
+    background: #adadff;
+    border-radius: 12px;
+    border: none;
+    padding: 6px 0;
+    text-align: center;
+    font-size: 12pt;
+    width: 75%;
+    outline: none;
+}
+
+.export-form button {
+    background: var(--color-dark-2);
+    color: var(--color-light-1);
+    width: 100%;
+    padding: 6px;
+    text-align: center;
+    border-radius: 12px;
+    text-decoration: none;
+    box-shadow: 0 6px 3px 0 #adadff80;
+    transition: 0.3s;
+    border: solid 1px #adadff;
+    font-size: 12pt;
+}
+
+.export-form button:hover {
+    filter: brightness(1.5);
+    box-shadow: 0 18px 6px -6px #adadff80;
+    transform: 
+        scale(1.05)
+        translateY(-6px)
+    ;
+}
+
+.export-form .preview {
+    padding: 3px;
+    height: 50%;
+    width: 75%;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    overflow-y: scroll;
+}
+
+.export-form .preview::-webkit-scrollbar {
+    display: none;
+}
+
+#exportTable {
+    overflow: hidden;
+    background: #adadff;
+    border-collapse: collapse;
+    border-radius: 0;
+    border: none;
+}
+
+#exportTable td, #exportTable th{
+    background: #adadff;
+    border: none;
+    color: #000;
+    border-bottom: solid 1px #050505;
+}
+
+#exportTable td.dbl {
+    background: #8585ff;
+}
+
+#exportTable th{
+    background: #4545ff;
+    color: #fff;
+}
+
+.export-form .flexbutton {
+    display: flex;
+    gap: 20px;
+    width: 75%;
+}
